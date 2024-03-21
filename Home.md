@@ -6,5 +6,7 @@ Vazifalar
 
 2. **Endi siz JavaScript-ni yozishni boshlashingiz mumkin.** `script` elementini yaratish bilan boshlang. Ushbu element JavaScript-ni HTML faylingizga yuklash uchun ishlatiladi. Siz ochilish `<script>` va yopish `</script>` tegidan foydalanishingiz kerak.
 
-3. **Eng kuchli vositalardan biri dasturchining konsolidir.** Brovzeringizga qarab **`F12`** klavishi bosganingizda istalgan sahifaning consoli chiqadi. 
+3. **Eng kuchli vositalardan biri dasturchining konsolidir.** Brovzeringizga qarab **`F12`** klavishi bosganingizda istalgan sahifaning consoli chiqadi. `console.log("Hello, World");` ni `<script>` ning ichiga yozing.
+
+
 
