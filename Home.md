@@ -1,0 +1,2 @@
+Vazifalarni belgilab qo`yish
+
